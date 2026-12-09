@@ -8,9 +8,6 @@
 #include <string>
 #include <vector>
 
-// from - to mod 6
-//     char waypoints[] = { 'r', 'o', 'y', 'g', 'b', 'v' }; //
-
 // this function loads a specified text file into a vector of characters
 std::vector<char> load_data(std::string file_name);
 
@@ -30,8 +27,7 @@ int main(void) {
     std::vector<char> programBravo = { 'v', 'b', 'g', 'y', 'o', 'r' }; // distance == 30
     std::vector<char> programDelta = { 'v', 'v', 'v', 'v', 'v', 'v' }; // distance == 35
 
-    // std::cout << distance('v', 'y') << std::endl;
-
+    // ...
     int cursor = 0;
     int total_distance = 0;
 
@@ -45,81 +41,6 @@ int main(void) {
     }
 
     std::cout << total_distance << std::endl;
-
-    // // ...
-    // int d = distance(waypoints[cursor], 'r');
-    // cursor += d;
-
-    // if (cursor >= 6) cursor -= 6;
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-    // // ...
-    // if (cursor >= 6) cursor -= 6;
-    // d = distance(waypoints[cursor], 'o');
-    // cursor += d;
-
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-    // // ...
-    // if (cursor >= 6) cursor -= 6;
-    // d = distance(waypoints[cursor], 'y');
-    // cursor += d;
-
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-    // // ...
-    // if (cursor >= 6) cursor -= 6;
-    // d = distance(waypoints[cursor], 'g');
-    // cursor += d;
-
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-    // // ...
-    // if (cursor >= 6) cursor -= 6;
-    // d = distance(waypoints[cursor], 'b');
-    // cursor += d;
-
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-    // // ...
-    // if (cursor >= 6) cursor -= 6;
-    // d = distance(waypoints[cursor], 'v');
-    // cursor += d;
-
-
-    // std::cout << "distance: " << d << std::endl;
-    // std::cout << "cursor  : " << cursor << std::endl << std::endl;
-    // total_distance += d;
-
-
-    //
-    std::cout << total_distance << std::endl;
-
-    // int d = 0;
-    // int dd = 0;
-    // int cursor = 0;
-    // for (int i = 0; i < programAlpha.size(); i++) {
-    //     d = distance(waypoints[cursor], programAlpha[i]);
-
-    // }
-
-    // std::cout << dd << std::endl;
-
 }
 
 int distance(char from, char to) {
