@@ -1,5 +1,7 @@
 // Day 02 - Fulminating Farmland
-// Write a program that ...
+// Write a program that reads a 'program' from a specified file; which is a sequence of the characters: 'r', 'o', 'y', 'g', 'b', 'v',
+// Then calculate the total distance travelled
+// https://adventofcode.com/2026/day/2
 // Author: Refaat Elhajj, December 02, 2026 
 #include <cstdio>
 #include <cstdlib>
